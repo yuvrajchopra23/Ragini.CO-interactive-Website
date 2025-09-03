@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Ragini.co</title>
+  <link rel="stylesheet" href="ragini.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navigation">
+    <!-- same navbar as other pages -->
+  </nav>
+
+  <section class="register-section">
+    <h2 class="heading"><h1>Course Registration</h1></h2>
+    <form class="registration-form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="" disabled selected>Select Time Slot</option>
+        <option value="morning">Morning</option>
+        <option value="morning">Evening</option>
+        <option value="morning">Night</option>
+      </select>
+      <select required>
+        <option value="" disabled selected>Select Course</option>
+        <option value="guitar">Guitar Basics</option>
+        <option value="piano">Piano Intermediate</option>
+        <option value="vocals">Vocal Training</option>
+      </select>
+      <button type="submit">Register Now</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Ragini.co | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
+
+
+  <script>
+    // Load selected course
+    let course = JSON.parse(localStorage.getItem("selectedCourse"));
+    let courseDetails = document.getElementById("course-details");
+
+    if (course) {
+      courseDetails.innerHTML = `
+        <h3>You are registering for: ${course.name}</h3>
+        <p>Price: ₹${course.price}</p>
+        <hr>
+      `;
+    }
+
+    // Handle form submission
+    document.getElementById("registration-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      let registrationData = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        schedule: document.getElementById("schedule").value,
+        course: course
+      };
+
+      // Save registration info (could send to backend later)
+      localStorage.setItem("registrationData", JSON.stringify(registrationData));
+
+      alert("🎉 Registration Successful for " + course.name);
+      window.location.href = "thank.html"; // optional thank you page
+    });
+  </script>
+
+</body>
+</html>

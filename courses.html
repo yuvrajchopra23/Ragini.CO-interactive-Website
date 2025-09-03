@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ragini - Courses</title>
+  <link rel="stylesheet" href="ragini.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+ <nav class="navigation">
+    <div class="logo">
+        <img src="logo_ragini.jpg" alt="Ragini.co Logo">
+    </div>
+
+    <ul class="nav-list">
+        <li><a href="ragini.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="buy.html">Buy</a></li>
+
+        <li class="dropdown">
+            <a href="#">Learn ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+            </ul>
+        </li>
+
+        <li class="cart-icon">
+            <a href="cart.html" data-count="0">🛒</a>
+        </li>
+    </ul>
+
+    <div class="nav-actions">
+        <div class="searchbar">
+            <input type="text" id="search" placeholder="Search videos, instruments, courses...">
+            <button class="btn btn-sm" onclick="searchSite()">SEARCH</button>
+        
+
+        <a href="login.html"><button class="btn btn-sm btn-wt">LOGIN</button></a>
+        <a href="signup.html"><button class="btn btn-sm btn-wt">SIGN UP</button></a>
+        </div>
+    </div>
+</nav>
+
+  <!-- Courses Section -->
+  <section class="courses">
+    <h1>Our Courses</h1>
+
+    <!-- Music Theory -->
+    <h2> Music Theory</h2>
+    <div class="course-container">
+      <div class="course-card">
+  <h3>Basic Music Theory</h3>
+  <p>Learn Rythms, Scales, Beats...</p>
+  <p>₹2,300</p>
+  <button class="btn" onclick="enrollCourse('Basic Music Theory', 2300)">Enroll Now</button>
+</div>
+
+        <div class="course-card">
+  <h3>Music Composition</h3>
+  <p>Learn To Compose Songs...</p>
+  <p>₹3,300</p>
+  <button class="btn" onclick="enrollCourse('Music Composition', 3300)">Enroll Now</button>
+</div>
+    </div>
+
+    <!-- Guitar -->
+    <h2> Guitar</h2>
+    <div class="course-container">
+     <div class="course-card">
+  <h3>Beginner Guitar Lessons</h3>
+  <p>Learn guitar basics from scratch...</p>
+  <p>₹2,000</p>
+  <button class="btn" onclick="enrollCourse('Beginner Guitar Lessons', 2000)">Enroll Now</button>
+</div>
+
+     <div class="course-card">
+  <h3>Fingerstyle Guitar Lessons</h3>
+  <p>Learn Fingerstyle and plucking...</p>
+  <p>₹2,500</p>
+  <button class="btn" onclick="enrollCourse('Fingerstyle Guitar Lessons', 2500)">Enroll Now</button>
+</div>
+    </div>
+
+    <!-- Singing -->
+    <h2> Vocals</h2>
+    <div class="course-container">
+        <div class="course-card">
+  <h3>Vocal Range</h3>
+  <p>Improve Your Vocal Range...</p>
+  <p>₹2,000</p>
+  <button class="btn" onclick="enrollCourse('Vocal Range', 2000)">Enroll Now</button>
+</div>
+      
+
+       <div class="course-card">
+  <h3>Indian Classical Singing</h3>
+  <p>Learn The Classical Indian Singing...</p>
+  <p>₹3,000</p>
+  <button class="btn" onclick="enrollCourse('Indian Classical Singing', 3000)">Enroll Now</button>
+</div>
+</div>
+    </div>
+  </section>
+<script src="ragini.js">
+function enrollCourse(courseName, coursePrice) {
+  // Save course details in localStorage
+  localStorage.setItem("selectedCourse", JSON.stringify({
+    name: courseName,
+    price: coursePrice
+  }));
+
+  // Redirect to registration page
+  window.location.href = "register.html";
+}
+</script>
+  <!-- Footer -->
+ <footer class="footer">         
+    <div class="footer-content">
+        <p>&copy; 2025 RAGINI.co | All Rights Reserved</p>
+    </div>
+</body>
+</html>

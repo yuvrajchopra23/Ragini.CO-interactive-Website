@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragini.co</title>
+    <link rel="stylesheet" href="ragini.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;  /* ensures full screen height */
+    background: rgba(0,0,0,0.3) url('raginibg.jpg') no-repeat center center / cover;
+    background-attachment: fixed;/* keeps image fixed */
+    background-blend-mode: darken;
+    font-family: 'Poppins', sans-serif;
+    backdrop-filter: blur(10px); /* glass effect */
+}
+
+
+</style>
+</head>
+<body>
+<nav class="navigation">
+    <div class="logo">
+        <img src="logo_ragini.jpg" alt="Ragini.co Logo">
+    </div>
+
+    <ul class="nav-list">
+        <li><a href="ragini.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="buy.html">Buy</a></li>
+
+        <li class="dropdown">
+            <a href="#">Learn ▼</a>
+            <ul class="dropdown-menu">
+                <li><a href="tutorials.html">Tutorials</a></li>
+                <li><a href="courses.html">Courses</a></li>
+            </ul>
+        </li>
+
+        <li class="cart-icon">
+            <a href="cart.html" data-count="0">🛒</a>
+        </li>
+    </ul>
+
+    <div class="nav-actions">
+        <div class="searchbar">
+            <input type="text" id="search" placeholder="Search videos, instruments, courses...">
+            <button class="btn btn-sm" onclick="searchSite()">SEARCH</button>
+
+        <a href="login.html"><button class="btn btn-sm btn-wt">LOGIN</button></a>
+        <a href="signup.html"><button class="btn btn-sm btn-wt">SIGN UP</button></a>
+        </div>
+    </div>
+</nav>
+
+    <section class="firstsection" id="Home">
+        <div class="box-main">
+            <div class="firsthalf">
+                <div class="heading">
+                    <h1><em>जहाँ शब्द असफल होते हैं, वहाँ संगीत बोलता है।</em></h1>
+                </div>
+                <div class="text-container">
+                    <h3><u>Elevate Your Sound Experience</u></h3>
+                    <p>
+                        Welcome to <b>RAGINI.co</b>, your ultimate destination for premium speakers and musical instruments. Whether you're an aspiring musician or an audiophile seeking unparalleled audio quality, we've got you covered.
+                    </p>
+
+                    <h3><u>Unleash Your Inner Musician</u></h3>
+                    <p>
+                        Explore our wide range of instruments – guitars, pianos, synthesizers, and more. Each crafted with precision to match your style and skill.
+                    </p>
+
+                    <h3><u>Powerful Speakers for Every Occasion</u></h3>
+                    <p>
+                        Experience crystal-clear sound with our speakers. From parties to home studios – find the perfect one for you.
+                    </p>
+
+                    <h3><u>Join Our Musical Community</u></h3>
+                    <p>
+                        At RAGINI.co, we believe music connects souls. Join our community, share experiences, and get inspired.
+                    </p>
+                </div>
+
+                <div class="buttons">
+                   <a href="buy.html"><button class="btn">BUY NOW</button></a>
+                    <a href="tutorials.html"><button class="btn btn-wt">WATCH TUTORIALS</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="ragini.js"></script>
+        
+    <!-- Footer -->
+<footer class="footer">         
+    <div class="footer-content">
+        <p>&copy; 2025 RAGINI.co | All Rights Reserved</p>
+    </div>
+</body>
+
+</html>
